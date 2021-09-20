@@ -55,7 +55,7 @@ Bootstrap comes with a variety of advantages and some of them are mentioned belo
 
 **Disadvantages of Bootstrap:**
 Like advantages, bootstrap also has some disadvantages and some of them are mentioned below.
-•	If you don’t do heavy customization in Bootstrap, then you would have to go an extra mile to create a different design otherwise all the websites would look the same. 
+•	If you don’t do heavy [customization in bootstrap](https://www.takethiscourse.net/learn-asp-net-with-bootstrap-entity-framework-javascript-c/), then you would have to go an extra mile to create a different design otherwise all the websites would look the same. 
 •	The styles in bootstrap are quite verbose and can lead to lots of unnecessary output. 
 •	It has a non-compliant HTML.
 •	Similarly, JavaScript is tied to jQuery and is known to be one of the commonesy library leaving most of the plugins unused. 
